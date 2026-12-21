@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "1.6",
+  "published": "2026-12-21T22:53:00Z",
+  "expires": "2027-01-20T22:53:00Z",
+  "min_from": "1.6",
+  "notes_ar": "إصلاح لينك embed، دمج الصوت والصورة، وتعارض البرنامج القديم",
+  "package": {
+    "url": "https://github.com/mt-download/mt-download-updates/releases/download/v1.6/M.T-Download-1.6.zip",
+    "size": 80693,
+    "sha256": "5fc6039080c2e5697ad48c3ce9887fe9f89dae33bf6785e04bae747ee6e4de79"
+  }
+}
