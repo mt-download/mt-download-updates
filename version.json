@@ -1,9 +1,14 @@
 {
-  "version": "1.13",
-  "zip": "https://raw.githubusercontent.com/mt-download/mt-download-updates/main/M.T-Download-1.13.zip",
-  "sha256": "97ee29dc44e2ef310929c8c85f8ba124310b89b119fe80fe77fd7828436447e6",
-  "notes": "التحديث التلقائي: البرنامج بقى يجيب النسخ الجديدة لوحده من الموقع، ويتأكد من الهاش قبل ما يستبدل نفسه، ويفتح تاني لوحده. كمان إصلاح إن التحميل اللي خلص بنجاح مايتعرضش كفشل، واسم الملف في الكارت، و«افتح المجلد» بقى يفتح فعلًا، وتحذير لو الملف نزل من غير صوت.",
-  "minVersion": "1.10",
-  "published": "2026-12-21T23:56:00Z",
-  "size": 101307
+  "schema": 1,
+  "channel": "stable",
+  "version": "1.6",
+  "published": "2026-12-21T22:53:00Z",
+  "expires": "2027-01-20T22:53:00Z",
+  "min_from": "1.6",
+  "notes_ar": "إصلاح لينك embed، دمج الصوت والصورة، وتعارض البرنامج القديم",
+  "package": {
+    "url": "https://github.com/mt-download/mt-download-updates/releases/download/v1.6/M.T-Download-1.6.zip",
+    "size": 80693,
+    "sha256": "5fc6039080c2e5697ad48c3ce9887fe9f89dae33bf6785e04bae747ee6e4de79"
+  }
 }
